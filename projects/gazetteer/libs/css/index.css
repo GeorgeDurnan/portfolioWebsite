@@ -1,0 +1,238 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+#map {
+  height: 100%;
+  width: 100%
+}
+
+table {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: transparent;
+  font-size: 1rem;
+}
+
+#info-table td,
+#currency-table td,
+#location-table td {
+  border: solid black;
+}
+
+td {
+  padding: 0.25rem;
+}
+
+#info-list-title {
+  text-align: center
+}
+
+#info-list-body {
+  columns: 2;
+}
+
+/* Flag */
+#flag {
+  position: absolute;
+  z-index: 999;
+  max-height: 4rem;
+  top: 2.5%;
+  right: 2.5%;
+  /*doesnt appear with important*/
+  width: 15% !important;
+}
+
+
+#flag img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*Country selector*/
+
+.form-select {
+  position: absolute;
+  width: 45% !important;
+  z-index: 999;
+  top: 2.5%;
+  left: 50%;
+  transform: translate(-50%);
+  text-align: center;
+  justify-content: center;
+  height: auto !important;
+  font-size: 1.5rem !important;
+  padding: 2vh !important;
+
+
+}
+
+/* Ensures drop down works  */
+.leaflet-control-layers {
+  width: auto !important;
+  height: auto !important;
+}
+
+.leaflet-control-layers-expanded {
+  padding: 1vh 1.5vh !important;
+  min-width: max-content !important;
+}
+
+/* Map/marker control size and centers image for laptop*/
+.leaflet-control-layers-toggle {
+  width: 4vh !important;
+  height: 4vh !important;
+  background-size: 60% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+/* Make all buttons same size for laptop*/
+.leaflet-bar .easy-button-button,
+.leaflet-control-zoom-in,
+.leaflet-control-zoom-out {
+  width: 4vh !important;
+  height: 4vh !important;
+  line-height: 4vh !important;
+}
+
+/* For mobile */
+.leaflet-touch .leaflet-bar .easy-button-button,
+.leaflet-touch .leaflet-control-zoom-in,
+.leaflet-touch .leaflet-control-zoom-out {
+  width: 6vh !important;
+  height: 6vh !important;
+  line-height: 6vh !important;
+
+}
+
+/*For mobile*/
+.leaflet-touch .leaflet-control-layers-toggle {
+  width: 6vh !important;
+  height: 6vh !important;
+}
+
+/* Modals */
+
+
+.modal-content {
+  background-color: transparent !important;
+  border: none !important;
+}
+
+.modal-body,
+.modal-footer {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.modal-header {
+  background-color: rgba(72, 142, 192, 0.9) !important;
+}
+
+/* weather modal */
+#weather-icon {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+#weather-modal {
+  background-size: cover;
+  background-position: center;
+}
+
+#weather-icon img {
+  padding: 0;
+}
+
+#weather-table tr td h6 {
+  display: inline-block;
+  border-radius: 10px;
+  padding: 5px;
+  font-size: 1.5rem;
+  background-color: white;
+}
+
+/* Music Modal */
+#music-list tbody tr {
+  border-top: solid black;
+}
+
+/* makes the music diamond*/
+.music-no {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: lightpink;
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 4px;
+  transform: rotate(45deg);
+  margin: 10px auto;
+  font-weight: bold;
+}
+
+/* Unrotates the number*/
+.music-no h6 {
+  transform: rotate(-45deg);
+  display: inline-block;
+  margin: 0;
+}
+
+/* Wiki modal */
+.wiki-image {
+  width: auto;
+  height: 200px;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.wiki-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.wiki-img-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/*Mobile phone adjustment*/
+@media screen and (max-width: 580px) {
+  #flag {
+    /*doesnt appear with important*/
+    width: 20vw !important;
+
+  }
+
+  .form-select {
+    font-size: 1rem !important;
+  }
+
+}
+
+/*Tablet adjustment*/
+@media screen and (min-device-width: 581px) and (max-width: 900px) {
+  #flag {
+    top: 2.5vw;
+    right: 2.5vw;
+    /*doesnt appear with important*/
+    width: 20vw !important;
+
+  }
+
+  .form-select {
+    top: 2.5vw;
+    font-size: 1.75rem !important;
+  }
+
+}
