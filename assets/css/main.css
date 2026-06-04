@@ -42,11 +42,13 @@
   width: 100%;
   height: auto;
 }
-.porfolio-info{
+
+.porfolio-info {
   width: 100% !important;
 
 }
-.modal-header{
+
+.modal-header {
   background-color: #059652;
 }
 
@@ -877,11 +879,15 @@ section,
 }
 
 .portfolio .portfolio-content {
+  height: 10rem !important;
   position: relative;
   overflow: hidden;
 }
 
 .portfolio .portfolio-content img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
   transition: 0.3s;
 }
 

@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/iportfolio/nooshe/static/css/main.042655d7.css",
+    "main.js": "/iportfolio/nooshe/static/js/main.4c992207.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/iportfolio/nooshe/static/js/453.fd2f0c4a.chunk.js",
+    "static/media/minitwilight.png": "/iportfolio/nooshe/static/media/minitwilight.7e773ae685120987779c.png",
+    "index.html": "/iportfolio/nooshe/index.html",
+    "main.042655d7.css.map": "/iportfolio/nooshe/static/css/main.042655d7.css.map",
+    "main.4c992207.js.map": "/iportfolio/nooshe/static/js/main.4c992207.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/iportfolio/nooshe/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.042655d7.css",
+    "static/js/main.4c992207.js"
+  ]
+}
